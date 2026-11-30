@@ -1,0 +1,8 @@
+<resources>
+    <!-- Base light theme using AppCompat without Material Design dependency -->
+    <style name="Base.Theme.TemplateWebview" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <style name="Theme.TemplateWebview" parent="Base.Theme.TemplateWebview" />
+</resources>

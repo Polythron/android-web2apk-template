@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Offline screen messages -->
+    <string name="error_no_internet_title">No internet connection</string>
+    <string name="error_no_internet_desc_cache_enabled">The first launch of the app requires an internet connection to download content.</string>
+    <string name="error_no_internet_desc_cache_disabled">This app requires an internet connection.</string>
+    <string name="error_waiting_for_connection">Waiting for connection...</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_app_icon">App icon</string>
+
+    <!-- File export and import messages -->
+    <string name="download_default_filename">downloaded_file</string>
+    <string name="download_success">File saved</string>
+    <string name="download_error">Failed to save file</string>
+    <string name="file_chooser_error">No file picker app found</string>
+</resources>

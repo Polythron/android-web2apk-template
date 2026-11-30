@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Offline screen messages -->
+    <string name="error_no_internet_title">Brak połączenia z internetem</string>
+    <string name="error_no_internet_desc_cache_enabled">Pierwsze uruchomienie aplikacji wymaga dostępu do internetu w celu pobrania zawartości.</string>
+    <string name="error_no_internet_desc_cache_disabled">Aplikacja wymaga dostępu do internetu.</string>
+    <string name="error_waiting_for_connection">Oczekuję na połączenie...</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_app_icon">Ikona aplikacji</string>
+
+    <!-- File export and import messages -->
+    <string name="download_default_filename">pobrany_plik</string>
+    <string name="download_success">Plik został zapisany</string>
+    <string name="download_error">Nie udało się zapisać pliku</string>
+    <string name="file_chooser_error">Nie znaleziono aplikacji do wyboru plików</string>
+</resources>

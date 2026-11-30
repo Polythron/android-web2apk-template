@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Native application name referenced by AndroidManifest.xml -->
+    <string name="app_name" translatable="false">Template Webview</string>
+
+    <!-- Target local or remote URL loaded on startup -->
+    <string name="app_url" translatable="false">http://192.168.1.4:3000</string>
+
+    <!-- Toggle WebView caching (true = LOAD_CACHE_ELSE_NETWORK with auto-refresh, false = LOAD_NO_CACHE) -->
+    <bool name="enable_cache">true</bool>
+</resources>
